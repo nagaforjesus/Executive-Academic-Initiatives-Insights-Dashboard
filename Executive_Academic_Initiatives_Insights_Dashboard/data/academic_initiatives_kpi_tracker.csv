@@ -1,0 +1,55 @@
+initiative_name,reporting_month,target_kpi,actual_kpi,budget_allocated,budget_spent,participants,kpi_variance,budget_utilization_pct,status
+Gateway Math Redesign,2025-08,79,76,96480,87827,448,-3,91.0,On Track
+Gateway Math Redesign,2025-09,94,86,140528,126738,508,-8,90.2,At Risk
+Gateway Math Redesign,2025-10,79,81,106211,82381,796,2,77.6,On Track
+Gateway Math Redesign,2025-11,94,81,50062,47680,534,-13,95.2,At Risk
+Gateway Math Redesign,2025-12,88,75,56824,60073,448,-13,105.7,At Risk
+Gateway Math Redesign,2026-01,94,103,50505,34923,351,9,69.1,Ahead
+Gateway Math Redesign,2026-02,76,78,54530,39448,544,2,72.3,On Track
+Gateway Math Redesign,2026-03,83,65,34349,22849,710,-18,66.5,At Risk
+Gateway Math Redesign,2026-04,73,59,106740,81241,822,-14,76.1,At Risk
+AI Tutoring Pilot,2025-08,70,78,88648,73345,489,8,82.7,Ahead
+AI Tutoring Pilot,2025-09,85,69,74273,75997,88,-16,102.3,At Risk
+AI Tutoring Pilot,2025-10,88,100,115904,65516,699,12,56.5,Ahead
+AI Tutoring Pilot,2025-11,70,77,54916,41226,85,7,75.1,Ahead
+AI Tutoring Pilot,2025-12,81,81,57039,38361,432,0,67.3,On Track
+AI Tutoring Pilot,2026-01,74,88,87265,85209,736,14,97.6,Ahead
+AI Tutoring Pilot,2026-02,73,56,76507,51977,241,-17,67.9,At Risk
+AI Tutoring Pilot,2026-03,92,105,79047,74440,410,13,94.2,Ahead
+AI Tutoring Pilot,2026-04,87,72,52137,48482,241,-15,93.0,At Risk
+Advising Outreach,2025-08,87,102,121523,91379,837,15,75.2,Ahead
+Advising Outreach,2025-09,93,97,51749,53072,365,4,102.6,On Track
+Advising Outreach,2025-10,81,66,130054,97275,428,-15,74.8,At Risk
+Advising Outreach,2025-11,94,77,56017,45984,160,-17,82.1,At Risk
+Advising Outreach,2025-12,81,88,30240,20583,409,7,68.1,Ahead
+Advising Outreach,2026-01,74,84,41528,29528,80,10,71.1,Ahead
+Advising Outreach,2026-02,94,105,93558,54926,785,11,58.7,Ahead
+Advising Outreach,2026-03,74,56,27307,27135,752,-18,99.4,At Risk
+Advising Outreach,2026-04,94,105,96532,94262,231,11,97.6,Ahead
+STEM Persistence Program,2025-08,81,93,25869,16296,371,12,63.0,Ahead
+STEM Persistence Program,2025-09,72,72,97794,97506,809,0,99.7,On Track
+STEM Persistence Program,2025-10,88,84,95518,89620,234,-4,93.8,On Track
+STEM Persistence Program,2025-11,82,76,70889,63813,282,-6,90.0,At Risk
+STEM Persistence Program,2025-12,84,69,103614,99383,483,-15,95.9,At Risk
+STEM Persistence Program,2026-01,73,66,119208,115213,692,-7,96.6,At Risk
+STEM Persistence Program,2026-02,81,64,133250,96607,573,-17,72.5,At Risk
+STEM Persistence Program,2026-03,83,80,79679,65074,200,-3,81.7,On Track
+STEM Persistence Program,2026-04,81,91,57689,42915,445,10,74.4,Ahead
+Online Success Initiative,2025-08,93,101,101368,95432,158,8,94.1,Ahead
+Online Success Initiative,2025-09,77,92,90453,81655,695,15,90.3,Ahead
+Online Success Initiative,2025-10,90,94,146024,130479,277,4,89.4,On Track
+Online Success Initiative,2025-11,92,96,42429,34231,475,4,80.7,On Track
+Online Success Initiative,2025-12,85,80,51083,35797,709,-5,70.1,At Risk
+Online Success Initiative,2026-01,81,72,62241,45371,531,-9,72.9,At Risk
+Online Success Initiative,2026-02,73,64,93670,84918,136,-9,90.7,At Risk
+Online Success Initiative,2026-03,84,92,55658,41049,283,8,73.8,Ahead
+Online Success Initiative,2026-04,91,103,76019,43976,710,12,57.8,Ahead
+Workforce Pathway Expansion,2025-08,94,105,74378,78824,209,11,106.0,Ahead
+Workforce Pathway Expansion,2025-09,94,83,99978,80821,740,-11,80.8,At Risk
+Workforce Pathway Expansion,2025-10,83,93,95659,65993,784,10,69.0,Ahead
+Workforce Pathway Expansion,2025-11,85,70,27169,28891,511,-15,106.3,At Risk
+Workforce Pathway Expansion,2025-12,87,75,74409,55440,385,-12,74.5,At Risk
+Workforce Pathway Expansion,2026-01,76,77,86270,57808,412,1,67.0,On Track
+Workforce Pathway Expansion,2026-02,93,82,64442,68314,877,-11,106.0,At Risk
+Workforce Pathway Expansion,2026-03,79,87,126873,121213,394,8,95.5,Ahead
+Workforce Pathway Expansion,2026-04,85,90,134303,143560,611,5,106.9,Ahead
